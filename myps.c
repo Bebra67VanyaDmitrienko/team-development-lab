@@ -177,5 +177,5 @@ int main(int argc, char *argv[]) {
 
     printf("Total: %d\n", shown);
 
-    return 0;
+    return 0
 }
