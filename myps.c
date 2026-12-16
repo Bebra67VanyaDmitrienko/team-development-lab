@@ -32,7 +32,7 @@ int compare_pid(const void *a, const void *b) {
 }
 
 int main(int argc, char *argv[]) {
-    if (argc > 1 && strcmp(argv[1], "--version") == 0) {
+    if (argc > 1 && (strcmp(argv[1], "--version") == 0 || strcmp(argv[1], "-v") == 0)) {
         printf("myps 1.0.0\n");
         return 0;
     }

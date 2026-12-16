@@ -5,7 +5,9 @@ myps: myps.c
 
 test: myps
 	./myps --version | grep -q "myps 1.0.0"
+	./myps -v | grep -q "myps 1.0.0"
 	@echo "Version test passed!"
+
 
 clean:
 	rm -f myps
