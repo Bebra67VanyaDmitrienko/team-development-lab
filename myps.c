@@ -32,6 +32,10 @@ int compare_pid(const void *a, const void *b) {
 }
 
 int main(int argc, char *argv[]) {
+    if (argc > 1 && strcmp(argv[1], "--version") == 0) {
+        printf("myps 1.0.0\n");
+        return 0;
+    }
     char *filter_states = NULL;
     int filter_pid = -1;
 
