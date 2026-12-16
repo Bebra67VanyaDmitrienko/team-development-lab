@@ -36,6 +36,12 @@ int main(int argc, char *argv[]) {
         printf("myps 1.0.0\n");
         return 0;
     }
+    
+    if (argc > 1 && (strcmp(argv[1], "--help") == 0 || strcmp(argv[1], "-h") == 0)) {
+    printf("Usage: myps [--version|-v] [--help|-h]\n");
+    printf("Displays active Linux processes.\n");
+    return 0;
+}
     char *filter_states = NULL;
     int filter_pid = -1;
 
